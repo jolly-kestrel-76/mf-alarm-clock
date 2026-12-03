@@ -9,7 +9,7 @@ white space, a single line, and the excuse itself (first-person clock voice).
 
 import os
 
-LINE = "I woke up on time. You didn't. I decided to wait: waking you up is above my pay grade."
+LINE = "I woke up on time. You didn't. Waking you up is above my pay grade."
 
 
 def validate(text: str) -> str:

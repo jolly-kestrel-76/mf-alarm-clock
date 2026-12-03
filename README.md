@@ -12,7 +12,7 @@ The funniest one-line excuse an alarm clock gives for letting its owner sleep in
 python3 main.py
 ```
 
-Writes the excuse to /output/entry.txt (one line, 86 characters, UTF-8).
+Writes the excuse to /output/entry.txt (one line, 66 characters, UTF-8).
 
 ---
 
